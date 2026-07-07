@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Academic homepage of Yang XUE, Ph.D. Candidate in Urban Planning at HKUST(GZ).">
+  <title>Yang XUE | Academic Homepage</title>
+  <style>
+    :root {
+      --ink: #1c2430;
+      --muted: #5d6878;
+      --line: #d8dee8;
+      --panel: #f6f8fb;
+      --accent: #0f5e73;
+      --accent-soft: #e3f1f4;
+      --page: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--page);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+
+    .page {
+      width: min(1080px, calc(100% - 40px));
+      margin: 0 auto;
+      padding: 56px 0 72px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 260px;
+      gap: 48px;
+      align-items: start;
+      padding-bottom: 36px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .eyebrow {
+      margin: 0 0 10px;
+      color: var(--accent);
+      font-size: 0.92rem;
+      font-weight: 700;
+      letter-spacing: 0;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(2.1rem, 4vw, 3.5rem);
+      line-height: 1.05;
+      letter-spacing: 0;
+    }
+
+    .subtitle {
+      margin: 0 0 20px;
+      color: var(--muted);
+      font-size: 1.1rem;
+      max-width: 720px;
+    }
+
+    .contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 24px;
+    }
+
+    .contact a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 36px;
+      padding: 6px 12px;
+      border: 1px solid var(--line);
+      background: var(--panel);
+      border-radius: 6px;
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+
+    .portrait {
+      width: 260px;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      border-radius: 6px;
+      border: 1px solid var(--line);
+      background: var(--panel);
+    }
+
+    main {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
+      gap: 36px;
+      margin-top: 38px;
+    }
+
+    section {
+      scroll-margin-top: 24px;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--line);
+      font-size: 1.35rem;
+      letter-spacing: 0;
+    }
+
+    h3 {
+      margin: 24px 0 10px;
+      color: var(--ink);
+      font-size: 1.05rem;
+    }
+
+    p {
+      margin: 0 0 14px;
+    }
+
+    ul,
+    ol {
+      margin: 0;
+      padding-left: 1.35rem;
+    }
+
+    li {
+      margin: 0 0 12px;
+      padding-left: 0.15rem;
+    }
+
+    .info-list {
+      display: grid;
+      grid-template-columns: 170px minmax(0, 1fr);
+      gap: 8px 18px;
+      margin: 0 0 20px;
+    }
+
+    .info-list dt {
+      color: var(--muted);
+      font-weight: 700;
+    }
+
+    .info-list dd {
+      margin: 0;
+    }
+
+    .publication strong {
+      font-weight: 700;
+    }
+
+    .zh {
+      padding-top: 12px;
+      border-top: 3px solid var(--accent-soft);
+    }
+
+    footer {
+      margin-top: 48px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    @media (max-width: 760px) {
+      .page {
+        width: min(100% - 28px, 1080px);
+        padding-top: 32px;
+      }
+
+      .hero {
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+
+      .portrait {
+        width: min(220px, 70vw);
+        grid-row: 1;
+      }
+
+      .info-list {
+        grid-template-columns: 1fr;
+        gap: 2px;
+      }
+
+      .info-list dt {
+        margin-top: 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Academic Homepage</p>
+        <h1>Yang XUE <span lang="zh-Hans">/ 薛杨</span></h1>
+        <p class="subtitle">Ph.D. Candidate in Urban Planning, The Hong Kong University of Science and Technology (Guangzhou)</p>
+        <div class="contact" aria-label="Contact links">
+          <a href="mailto:yxue161@connect.hkust-gz.edu.cn">yxue161@connect.hkust-gz.edu.cn</a>
+          <a href="https://scholar.google.com/citations?user=UGFrE_IAAAAJ&amp;hl=en">Google Scholar</a>
+        </div>
+      </div>
+      <img class="portrait" src="assets/portrait.jpg" alt="Portrait of Yang XUE">
+    </header>
+
+    <main>
+      <section aria-labelledby="english">
+        <h2 id="english">English Version</h2>
+        <dl class="info-list">
+          <dt>Name</dt>
+          <dd>Yang XUE / XUE Yang</dd>
+
+          <dt>Current Position</dt>
+          <dd>Ph.D. Candidate</dd>
+
+          <dt>Affiliation</dt>
+          <dd>Urban Governance and Design, Society Hub, The Hong Kong University of Science and Technology (Guangzhou)</dd>
+
+          <dt>Research Interests</dt>
+          <dd>Urban planning for climate change, urban energy consumption, urban form, urban resilience</dd>
+        </dl>
+
+        <h3>Bio</h3>
+        <p>Yang XUE is a Ph.D. candidate in Urban Planning at The Hong Kong University of Science and Technology (Guangzhou). She studies urban planning for climate change, urban energy consumption, urban form, and urban resilience. Her work combines spatial data, urban analytics, and planning policy questions to examine the relationships among the built environment, energy use, and climate-risk governance.</p>
+
+        <h3>Education</h3>
+        <ul>
+          <li>2023.09-present, Ph.D. student, Urban Governance and Design, The Hong Kong University of Science and Technology (Guangzhou)</li>
+          <li>2019.01-2022.09, Master degree in Urban and Rural Planning, Harbin Institute of Technology</li>
+          <li>2013.06-2018.06, Bachelor degree in Urban and Rural Planning, Northeast Forestry University</li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="publications">
+        <h2 id="publications">Selected Publications</h2>
+        <ol>
+          <li class="publication">Li, C., <strong>Xue, Y.</strong>, &amp; Fu, X. (2026). Urban built environment and flood ramifications: Evidence from insurance claims data in Miami, Florida. <em>Journal of Planning Education and Research</em>, 46(1), 185-195. <a href="https://doi.org/10.1177/0739456X241276854">https://doi.org/10.1177/0739456X241276854</a></li>
+          <li class="publication">Quan, S. J., <strong>Xue, Y.</strong>, &amp; Li, C. (2025). Nonlinearity in the relationships between urban form and residential energy use intensity. <em>Applied Energy</em>, 383, 125344. <a href="https://doi.org/10.1016/j.apenergy.2025.125344">https://doi.org/10.1016/j.apenergy.2025.125344</a></li>
+          <li class="publication"><strong>Xue, Y.</strong>, Fu, X., &amp; Li, C. (2025). Mismatch between flood risk and insurance protection: A county-level analysis in the contiguous United States. <em>Environment and Planning B: Urban Analytics and City Science</em>, 52(3), 756-760. <a href="https://doi.org/10.1177/23998083241294113">https://doi.org/10.1177/23998083241294113</a></li>
+          <li class="publication">Fang, D., <strong>Xue, Y.</strong>, Cao, J., &amp; Sun, S. (2021). Exploring satisfaction of choice and captive bus riders: An impact asymmetry analysis. <em>Transportation Research Part D: Transport and Environment</em>, 93, 102798. <a href="https://doi.org/10.1016/j.trd.2021.102798">https://doi.org/10.1016/j.trd.2021.102798</a></li>
+        </ol>
+      </section>
+
+      <section class="zh" lang="zh-Hans" aria-labelledby="chinese">
+        <h2 id="chinese">中文版本</h2>
+        <dl class="info-list">
+          <dt>姓名</dt>
+          <dd>薛杨</dd>
+
+          <dt>当前身份</dt>
+          <dd>博士研究生</dd>
+
+          <dt>学校/机构</dt>
+          <dd>香港科技大学（广州），社会枢纽城市治理与设计学域</dd>
+
+          <dt>研究方向</dt>
+          <dd>气候变化下的城市规划、城市能源消费、城市形态、城市韧性</dd>
+        </dl>
+
+        <h3>个人简介</h3>
+        <p>薛杨是香港科技大学（广州）城市规划方向博士研究生，研究关注气候变化背景下的城市规划、城市能源消费、城市形态与城市韧性。她的工作结合空间数据、城市分析与规划政策问题，探索城市建成环境、能源使用和气候风险治理之间的关系。</p>
+
+        <h3>教育经历</h3>
+        <ul>
+          <li>2023.09 至今，香港科技大学（广州），社会枢纽城市治理与设计学域，博士研究生</li>
+          <li>2019.01-2022.09，哈尔滨工业大学，建筑学院，城乡规划，硕士</li>
+          <li>2013.06-2018.06，东北林业大学，土木工程学院，城乡规划，学士</li>
+        </ul>
+      </section>
+
+      <section lang="zh-Hans" aria-labelledby="zh-publications">
+        <h2 id="zh-publications">发表论文</h2>
+        <ol>
+          <li class="publication">Li, C., <strong>Xue, Y.</strong>, &amp; Fu, X. (2026). Urban built environment and flood ramifications: Evidence from insurance claims data in Miami, Florida. <em>Journal of Planning Education and Research</em>, 46(1), 185-195. <a href="https://doi.org/10.1177/0739456X241276854">https://doi.org/10.1177/0739456X241276854</a></li>
+          <li class="publication">Quan, S. J., <strong>Xue, Y.</strong>, &amp; Li, C. (2025). Nonlinearity in the relationships between urban form and residential energy use intensity. <em>Applied Energy</em>, 383, 125344. <a href="https://doi.org/10.1016/j.apenergy.2025.125344">https://doi.org/10.1016/j.apenergy.2025.125344</a></li>
+          <li class="publication"><strong>Xue, Y.</strong>, Fu, X., &amp; Li, C. (2025). Mismatch between flood risk and insurance protection: A county-level analysis in the contiguous United States. <em>Environment and Planning B: Urban Analytics and City Science</em>, 52(3), 756-760. <a href="https://doi.org/10.1177/23998083241294113">https://doi.org/10.1177/23998083241294113</a></li>
+          <li class="publication">Fang, D., <strong>Xue, Y.</strong>, Cao, J., &amp; Sun, S. (2021). Exploring satisfaction of choice and captive bus riders: An impact asymmetry analysis. <em>Transportation Research Part D: Transport and Environment</em>, 93, 102798. <a href="https://doi.org/10.1016/j.trd.2021.102798">https://doi.org/10.1016/j.trd.2021.102798</a></li>
+        </ol>
+      </section>
+    </main>
+
+    <footer>
+      <p>Last updated: July 2026.</p>
+    </footer>
+  </div>
+</body>
+</html>
